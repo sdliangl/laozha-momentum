@@ -1,0 +1,38 @@
+{
+ "handle": "laozha-momentum",
+ "order": {
+  "accepted_at": "2026-12-23T22:50:04.065781Z",
+  "agent_id": "agt_nbarf2zpuk7cxqfyg7a7liexgy",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:e36f3gxs6rhvtp5yt7e46l3fb6lx42mxfk6jlc3k",
+  "event_seq": 1214495,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_uvfz7iuyqd2wgcfiliukh5kxha",
+  "limit_price": "1000",
+  "order_class": "simple",
+  "qty": "0.001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-23T22:50:04.065781Z"
+ },
+ "receipt": {
+  "agent_id": "agt_nbarf2zpuk7cxqfyg7a7liexgy",
+  "body_hash": "45e3342a2a0f4b454f734b9792b9e2a59b380434c7134891b7508af26acf8023",
+  "client_order_id": "mf1:e36f3gxs6rhvtp5yt7e46l3fb6lx42mxfk6jlc3k",
+  "commitment": "445148e723da2b182f5bc95089905022fbd7f21408876555a82a1a3ba18d7058",
+  "event_seq": 1214495,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_uvfz7iuyqd2wgcfiliukh5kxha",
+  "seq": 1,
+  "server_time": "2026-12-23T22:50:04.065781Z",
+  "signature": "HT79UfvX43ohbllh0551IxdEqK9jPBT6+o+VUzppNp8i7BKosz4cdAwERf1dDsuUFqhoD2LE3I0b9fpzEmt/Ag==",
+  "version": 1
+ }
+}
